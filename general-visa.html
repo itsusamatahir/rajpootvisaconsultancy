@@ -1,0 +1,574 @@
+<!doctype html>
+<html class="no-js" lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="x-ua-compatible" content="ie=edge">
+    <title>Rajpoot Consultancy</title>
+    <meta name="description" content="">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link rel="manifest" href="site.html">
+    <link rel="shortcut icon" type="image/x-icon" href="assets/favicon.png">
+    <!-- Place favicon.ico in the root directory -->
+
+    <!-- CSS here -->
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/animate.min.css">
+    <link rel="stylesheet" href="assets/css/custom-animation.css">
+    <link rel="stylesheet" href="assets/css/magnific-popup.css">
+    <link rel="stylesheet" href="assets/css/fontawesome.min.css">
+    <link rel="stylesheet" href="assets/css/meanmenu.css">
+    <link rel="stylesheet" href="assets/css/flaticon.css">
+    <link rel="stylesheet" href="assets/css/nice-select.css">    
+    <link rel="stylesheet" href="assets/css/venobox.min.css">
+    <link rel="stylesheet" href="assets/css/backToTop.css">
+    <link rel="stylesheet" href="assets/css/slick.css">
+    <link rel="stylesheet" href="assets/css/owl.carousel.min.css">
+    <link rel="stylesheet" href="assets/css/swiper-bundle.css">
+    <link rel="stylesheet" href="assets/css/default.css">
+    <link rel="stylesheet" href="assets/css/main.css">
+    
+    <style>
+        .download-btn {
+            background-color: #2c5aa0;
+            color: white;
+            padding: 12px 25px;
+            border-radius: 5px;
+            text-decoration: none;
+            display: inline-block;
+            margin: 10px 0;
+            transition: all 0.3s;
+            border: none;
+            font-weight: 600;
+        }
+        .download-btn:hover {
+            background-color: #1e3d6f;
+            color: white;
+            transform: translateY(-2px);
+        }
+        .download-section {
+            background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+            padding: 30px;
+            border-radius: 10px;
+            margin: 30px 0;
+            border-left: 5px solid #2c5aa0;
+        }
+        
+        /* Success Message Styles */
+        .download-success {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            background: #28a745;
+            color: white;
+            padding: 20px 25px;
+            border-radius: 10px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            z-index: 10000;
+            display: none;
+            align-items: center;
+            animation: slideInRight 0.5s ease-out;
+            max-width: 350px;
+            border-left: 5px solid #1e7e34;
+        }
+        
+        .download-success.show {
+            display: flex;
+        }
+        
+        .download-success-icon {
+            font-size: 24px;
+            margin-right: 15px;
+            animation: bounce 0.6s ease-in-out;
+        }
+        
+        .download-success-content h4 {
+            margin: 0 0 5px 0;
+            font-size: 18px;
+            font-weight: 600;
+        }
+        
+        .download-success-content p {
+            margin: 0;
+            font-size: 14px;
+            opacity: 0.9;
+        }
+        
+        @keyframes slideInRight {
+            from {
+                transform: translateX(100%);
+                opacity: 0;
+            }
+            to {
+                transform: translateX(0);
+                opacity: 1;
+            }
+        }
+        
+        @keyframes bounce {
+            0%, 20%, 60%, 100% {
+                transform: translateY(0);
+            }
+            40% {
+                transform: translateY(-10px);
+            }
+            80% {
+                transform: translateY(-5px);
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!--[if lte IE 9]>
+            <p class="browserupgrade">You are using an <strong>outdated</strong> browser. Please <a href="https://browsehappy.com/">upgrade your browser</a> to improve your experience and security.</p>
+        <![endif]-->
+
+    <!-- Download Success Message -->
+    <div class="download-success" id="downloadSuccess">
+        <div class="download-success-icon">
+            <i class="fas fa-check-circle"></i>
+        </div>
+        <div class="download-success-content">
+            <h4>Download Started!</h4>
+            <p>Your document is being downloaded...</p>
+        </div>
+    </div>
+
+    <!-- preloader -->
+    <div id="preloader">
+        <div class="preloader">
+            <span></span>
+            <span></span>
+        </div>
+    </div>
+    <!-- preloader end  -->
+
+    <!-- back to top start -->
+    <div class="progress-wrap">
+        <svg class="progress-circle svg-content" width="100%" height="100%" viewBox="-1 -1 102 102">
+            <path d="M50,1 a49,49 0 0,1 0,98 a49,49 0 0,1 0,-98" />
+        </svg>
+    </div>
+    <!-- back to top end -->
+
+<!-- header area start here -->
+<header>
+    <div class="header-menu header-sticky">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-xxl-2 col-xl-2 col-lg-2 col-8">
+                    <div class="header-logo ">
+                        <a href="index.html"><img src="assets/img/logo/logo.png" class="img-fluid" alt="img"></a>
+                    </div>
+                </div>
+                <div class="col-xxl-7 col-xl-7 col-lg-7 col-4">
+                    <div class="main-menu d-none d-lg-block ">
+                        <nav id="mobile-menu">
+                            <ul>
+                                <li><a href="index.html">HOME</a>
+                                   
+                                </li>
+                                <li><a href="about.html">About US</a></li>
+                               
+                                 
+                                <li class="menu-item-has-children"><a href="Services.html">OurServices</a>
+                                    <ul class="sub-menu">
+                                        <li><a href="student-visa.html">Student Visa Services</a></li>
+                                          <li><a href="immigration-visa.html">Immigration Services</a></li>
+                                            <li><a href="business-visa.html">Business Visitor Visa Services</a></li>
+                                              <li><a href="general-visa.html">General Visitor Visa Services</a></li>
+                                                 <li><a href="tourism.html"> Tourism Visa Services</a></li>
+                                                  <li><a href="Employment.html"> Official Travel Visa Services (for Company Employees)</a></li>
+                                                    <li><a href="hajj.html">Hajj & Umrah Travel Visa Services</a></li>
+                                    </ul>
+                                </li>
+                                 <li><a href="media.html">Our Media Gallary</a></li>
+
+                            
+                                <li><a href="contact.html">CONTACT</a></li>
+                            </ul>
+                        </nav>
+                    </div>
+                    <div class="side-menu-icon d-lg-none text-end">
+                        <button class="side-toggle"><i class="far fa-bars"></i></button>
+                    </div>
+                </div>
+                <div class="col-xxl-3 col-xl-3 col-lg-3">
+                    <div class="main-menu-wrapper d-flex align-items-center justify-content-end">
+                        <div class="main-menu-wrapper__search text-left">
+                          <a class="search-btn nav-search search-trigger" href="#"><i class="fal fa-search"></i></a>
+                        </div>
+                        <div class="main-menu-wrapper__call-number d-flex align-items-center">
+                            <div class="main-menu-wrapper__call-icon mr-10">
+                                <img src="assets/img/menu-icon/chatting.png" alt="">
+                            </div>
+                            <div class="main-menu-wrapper__call-text">
+                                <span>Contact Us</span>
+                                <h5><a href="tel:(+92) 321 8429308">(+92) 321 8429308</a></h5>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+<div class="offcanvas-overlay"></div>
+<div class="fix">
+    <div class="side-info">
+        <button class="side-info-close"><i class="fal fa-times"></i></button>
+        <div class="side-info-content">
+            <div class="mobile-menu"></div>
+        </div>
+    </div>
+</div>
+</header>
+
+<!-- Fullscreen search -->
+<div class="search-wrap">
+    <div class="search-inner">
+        <i class="fal fa-times search-close" id="search-close"></i>
+        <div class="search-cell">
+            <form method="get">
+                <div class="search-field-holder">
+                    <input type="search" class="main-search-input" placeholder="Search Entire Store...">
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+<!-- end fullscreen search -->
+
+<!-- header area end here -->
+
+<!-- page title area start -->
+<div class="page-title__area pt-110" style="background-image: url(assets/img/about-us/ab-us.jpg);">
+    <div class="container">
+        <div class="row">
+           <div class="col-xxl-12">
+              <div class="page__title-wrapper text-center">
+                 <h3 class="pb-100">General Visitor Visa Services</h3>
+              </div>
+           </div>
+        </div>
+     </div>
+     <nav class="breadccrumb-bg">
+        <ul class="breadcrumb justify-content-center pt-20 pb-20">
+           <li class="bd-items"><a href="index.html">Home</a></li>
+           <li class="bd-items bdritems">|</li>
+           <li class="bd-items"> <a href="general-visa.html">General Visitor Visa Services</a></li>
+        </ul>
+     </nav>
+</div>
+ <!-- page title area end -->
+
+ <main>
+
+
+<!-- business area start here -->
+<div class="businnes-area pt-120 pb-90">
+    <div class="container">
+        <div class="row">
+            <div class="col-xxl-4 col-xl-4 col-lg-4">
+                <div class="sidebar-left__wrapper">
+                    <div class="sidebar__widget mb-30">
+                        <div class="sidebar__widget-content">
+                            <div class="cat-link">
+                                <ul>
+                        
+                                    <!--<li><a  href="student-visa.html"> Student Visa</a></li>-->
+                                    <!--<li><a href="immigration-visa.html">immigration Visa</a></li>-->
+                                    <!--<li><a href="business-visa.html">Business Visa</a></li>-->
+                                    <li><a   class="active" href="general-visa.html"> Gerneral Visitor Visa</a></li>
+                                    <!--<li><a href="tourism.html">Tourism Visa</a></li>-->
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="sidebar__widget mb-30 theme-bg pd-30">
+                        <div class="sidebar__widget-title title-white mb-40">
+                            <h4>Download</h4>
+                        </div>
+                        <div class="sidebar__widget-content">
+                                <ul>
+                                <li class="d-flex align-items-center mb-20 pdf-btm-border">
+                                        <div class="docu__thumb mr-15">
+                                            <a href="javascript:void(0)" class="download-document" data-doc="General Visitor Visa Check List.pdf"><i class="fas fa-file-pdf"></i></a>
+                                        </div>
+                                        <div class="docu__text">
+                                            <h6><a href="javascript:void(0)" class="download-document" data-doc="General Visitor Visa Check List.pdf">RVC-Gerneral Visitor Visa Check List</a></h6>
+                                            <p>PDF<span>1.2Mb</span></p> 
+                                        </div>
+                                </li>
+                             
+
+                                </ul>
+                            </div>
+                        </div>
+                 </div>
+            </div>
+
+            <div class="col-xxl-8 col-xl-8 col-lg-8">
+                <div class="sidebar__deatils">
+                    <div class="visa-details">
+                        <div class="visa-deatils__thumb mb-40">
+                            <img src="assets/img/business-visa/General-Visitor-Visa-Services.jpg" alt="">
+                        </div>
+                        <p class="mb-30">At Rajpoot Visa Consultancy, we make your travel dreams come true with our professional General Visitor Visa Services. Whether you're planning to visit family and friends, explore new destinations, or experience different cultures, our expert consultants ensure a smooth and stress-free visa process.
+                        </p>
+                        <p class="mb-35">We assist applicants in obtaining Visitor Visas for all countries, providing personalized guidance from documentation to application submission and interview preparation. Our team ensures your application meets all embassy requirements — giving you the best chance of approval.</p>
+            
+                        <p class="mb-35">With our extensive experience and up-to-date visa regulations knowledge, we help travelers secure visitor visas for top destinations around the world, including the UK, USA, Canada, Australia, Europe, and beyond.</p>
+                    </div>
+                    
+                  
+
+                    <div class="necessary">
+                        <div class="row">
+                            <div class="col-xxl-6 col-xl-6">
+                                <div class="necessary__box-thumb">
+                                    <img src="assets/img/business-visa/General-Visitor-Visa1.png" alt="">
+                                </div>
+                            </div>
+                            <div class="col-xxl-6 col-xl-6">
+                                <div class="necessary__box">
+                                    <h4 class="necessary__title mb-25">
+                                       Our General Visitor Visa Services Include:
+                                    </h4>
+                                    <ul class="necessary-link mb-20">
+                                        <li><i class="fal fa-check-square"></i> Tourist & Family Visit Visa Assistance</li>
+                                        <li><i class="fal fa-check-square"></i> Complete Documentation Support</li>
+                                        <li><i class="fal fa-check-square"></i> Application Preparation & Submission</li>
+                                        <li><i class="fal fa-check-square"></i> Financial & Travel Insurance Guidance</li>
+                                        <li><i class="fal fa-check-square"></i> Interview Preparation & Travel Advice</li>
+                                        <li><i class="fal fa-check-square"></i> Assistance for All Major Countries</li>
+                                    </ul>
+                                </div>
+                                  <p class="mb-35">At Rajpoot Visa Consultancy, we combine experience, transparency, and personalized service to make your travel journey simple and successful. Whether you're visiting family, exploring new destinations, or experiencing different cultures, we're here to guide you every step of the way.</p>
+                            </div>
+                        </div>
+                    </div>
+               </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- business area end here -->
+</main>
+
+ 
+<!-- footer area start -->
+<footer>
+    <div class="footer__area footer-bg2 pt-95 pb-70" style="background-image: url(assets/img/footer-bg/footer-bg.jpg);">
+        <div class="container">
+            <div class="row">
+                <div class="col-xxl-3 col-xl-3 col-lg-3 col-sm-6 wow fadeInUp" data-wow-delay="0.3s" style="visibility: visible; animation-delay: 0.3s; animation-name: fadeInUp;">
+                    <div class="footer__widget mb-30">
+                        <div class="footer__widget-title">
+                            <div class="logo mb-30">
+                                <a href="index.html"><img src="assets/img/footer-logo/f-logo.png" alt="logo"></a>
+                            </div>
+                        </div>
+                        <div class="footer__widget-content">
+                            <div class="footer__logo-area">
+                                <p>Rajpoot Visa-Consultancy provides trusted, transparent and professional visa guidance for students, tourists, immigrants and business travelers. Our commitment to integrity and honesty makes us your reliable partner for all global visa needs.</p>
+                                <div class="social">
+                                    <ul>
+                                        <li><a href="https://www.facebook.com/profile.php?id=61584082704601&sk=about_contact_and_basic_info"><i class="fab fa-facebook-f"></i></a></li>
+                                      
+                                        <li><a href="https://ca.pinterest.com/rajpootvisaconsultancy/"><i class="fab fa-pinterest-p"></i></a></li>
+                                        <li><a href="https://www.instagram.com/rajpoot.visaconsultancy/?next=%2F"><i class="fab fa-instagram"></i></a></li>
+                                        <li><a href="https://www.linkedin.com/company/rajpoot-visa-consultancy-tourism-tour-operator/about/?viewAsMember=true"><i class="fab fa-linkedin-in"></i></a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-xxl-3 col-xl-3 col-lg-3 col-sm-6 wow fadeInUp" data-wow-delay="0.5s" style="visibility: visible; animation-delay: 0.5s; animation-name: fadeInUp;">
+                    <div class="footer__widget margin-left-100 mb-30">
+                        <div class="footer__widget-title mb-25">
+                            <h2>Quick Links</h2>
+                        </div>
+                        <div class="footer__widget-content">
+                            <div class="footer__services">
+                                <ul>
+                                    <li><a href="index.html">Home</a></li>
+                                    <li><a href="about.html">About Us</a></li>
+                                      <li><a href="Services.html">Our Services</a></li>
+                                        <li><a href="media.html">Our Media Gallary</a></li>
+                                    <li><a href="contact.html">Contact Us</a></li>
+                                    <li><a href="book.html">Book Appointment</a></li>
+                                     <li><a href="privacypolicy.html">Privacy Policy</a></li>
+                                    <li><a href="terms&condition.html">Terms & Conditions</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-xxl-3 col-xl-3 col-lg-3 col-sm-6 wow fadeInUp" data-wow-delay="0.7s" style="visibility: visible; animation-delay: 0.7s; animation-name: fadeInUp;">
+                    <div class="footer__widget margin-left-30 mb-30">
+                        <div class="footer__widget-title mb-25">
+                            <h2>Visa Information</h2>
+                        </div>
+                        <div class="footer__widget-content">
+                            <div class="footer__services">
+                               <ul class="footer-widget_menu-link">
+                          
+                            <li><a href="student-visa.html">Student Visa Services</a></li>
+                            <li><a href="immigration-visa.html">Immigration Services</a></li>
+                            <li><a href="business-visa.html">Business Visitor Visa Services</a></li>
+                            <li><a href="general-visa.html">General Visitor Visa Services</a></li>
+                            <li><a href="tourism.html">Tourism Visa Services</a></li>
+                            <li><a href="Employment.html">Official Travel Visa Services (for Company Employees)</a></li>
+                              <li><a href="hajj.html">Hajj & Umrah Travel Visa Services</a></li>
+                        </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-xxl-3 col-xl-3 col-lg-3 col-sm-6 wow fadeInUp" data-wow-delay="0.9s" style="visibility: visible; animation-delay: 0.9s; animation-name: fadeInUp;">
+                    <div class="footer-widget mb-30">
+                        <div class="footer__widget-title mb-30">
+                            <h2>Office Timing</h2>
+                        </div>
+
+
+<div class="subscribe-footer mb-35">
+    <form id="newsletter-form">
+        <input type="email" id="email" placeholder="Enter email to receive updates" required>
+        <button type="submit">Submit</button>
+    </form>
+    <div id="success-message" style="display:none; color:#E48216; margin-top: 10px;">
+        Thank you! Your email has been successfully submitted.
+    </div>
+</div>
+
+<script>
+    document.getElementById('newsletter-form').addEventListener('submit', function(event) {
+        event.preventDefault(); // Prevent the form from actually submitting
+
+        var successMessage = document.getElementById('success-message');
+        
+        // Show success message
+        successMessage.style.display = 'block';
+    });
+</script>
+
+
+                        <div class="footer__services ">
+                            <ul>
+                                <li><span>Opening Time</span> </li>
+                                <li><span> Mon - Fri :    9:00 AM - 5:00 PM</span> </li>
+                                <li><span> Saturday : By Appointment Only</span> </li>
+                                <li><span> Sunday : Closed</span> </li>
+                             
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+<div class="footer-coptright theme-bg">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-xxl-8 col-xl-8 col-lg-8 col-md-6">
+                <div class="footer__text">
+                    <p>Copyright ©2026. All Rights Reserved</p>
+                </div>
+            </div>
+            <div class="col-xxl-4 col-xl-4 col-lg-4 col-md-6">
+                <div class="footer-copyright__wrapper footer-copyright__wrapper2">
+                    <div class="footer-call d-flex align-items-center">
+                        <div class="footer-copyright__wrapper__icon mr-10">
+                            <i class="fal fa-headset"></i>
+                        </div>
+                        <div class="footer-copyright__wrapper__call-number">
+                            <span>Call</span>
+                            <h5><a href="tel:+1878298023">+92 42 36413039</a></h5>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+</footer>
+<!-- footer area end -->
+
+    <!-- JS here -->
+    <script src="assets/js/vendor/jquery.min.js"></script>
+    <script src="assets/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/isotope.pkgd.min.js"></script>
+    <script src="assets/js/slick.min.js"></script>
+    <script src="assets/js/swiper-bundle.js"></script>
+    <script src="assets/js/jquery.nice-select.min.js"></script>    
+    <script src="assets/js/venobox.min.js"></script>
+    <script src="assets/js/backToTop.js"></script>
+    <script src="assets/js/jquery.meanmenu.min.js"></script>
+    <script src="assets/js/imagesloaded.pkgd.min.js"></script>
+    <script src="assets/js/waypoints.min.js"></script>
+    <script src="assets/js/jquery.counterup.min.js"></script>
+    <script src="assets/js/owl.carousel.min.js"></script>
+    <script src="assets/js/jquery.magnific-popup.min.js"></script>
+    <script src="assets/js/ajax-form.js"></script>
+    <script src="assets/js/wow.min.js"></script>
+    <script src="assets/js/main.js"></script>
+    
+    <script>
+        // Document download functionality
+        document.addEventListener('DOMContentLoaded', function() {
+            // Add event listeners to download buttons
+            const downloadButtons = document.querySelectorAll('.download-document');
+            const downloadSuccess = document.getElementById('downloadSuccess');
+            
+            downloadButtons.forEach(button => {
+                button.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    
+                    // Get the document name from data attribute
+                    const documentName = this.getAttribute('data-doc');
+                    
+                    // Show loading animation
+                    const originalText = this.innerHTML;
+                    if (this.tagName === 'BUTTON') {
+                        this.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Preparing...';
+                        this.disabled = true;
+                    }
+                    
+                    // Simulate a brief loading period for better UX
+                    setTimeout(() => {
+                        // Create a temporary anchor element to trigger download
+                        const downloadLink = document.createElement('a');
+                        
+                        // ⚠️ FILE URL - CHANGE THIS PATH IF NEEDED ⚠️
+                        downloadLink.href = 'documents/' + documentName;
+                        
+                        downloadLink.download = documentName;
+                        document.body.appendChild(downloadLink);
+                        downloadLink.click();
+                        document.body.removeChild(downloadLink);
+                        
+                        // Show success message
+                        downloadSuccess.classList.add('show');
+                        
+                        // Hide success message after 4 seconds
+                        setTimeout(() => {
+                            downloadSuccess.classList.remove('show');
+                        }, 4000);
+                        
+                        // Reset button state
+                        if (this.tagName === 'BUTTON') {
+                            this.innerHTML = originalText;
+                            this.disabled = false;
+                        }
+                        
+                    }, 1500); // 1.5 second loading simulation
+                });
+            });
+        });
+    </script>
+</body>
+</html>
